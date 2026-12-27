@@ -1,4 +1,4 @@
-# The laptop brain writes a real .env from .env.example. Never commit it.
+# The brain writes a real .env from .env.example. Never commit it.
 .env
 .venv/
 __pycache__/
